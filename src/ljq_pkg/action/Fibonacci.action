@@ -1,0 +1,9 @@
+# 目标：计算斐波那契数列的项数
+int32 order
+---
+# 结果：最终的斐波那契数列
+int32[] sequence
+---
+# 反馈：当前计算进度
+int32[] partial_sequence
+float64 progress   # 进度百分比
